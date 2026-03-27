@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header class="hero">
+    <h1>💜Our Support Blog☮️</h1>
+    <p>Write! Create! Share! Enjoy!</p>
+  </header>
+
+  <!-- Controls: Dark Mode & Search -->
+  <div id="controls">
+    <input type="text" id="searchInput" placeholder="Search posts...">
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </div>
+
+  <!-- New Post Form -->
+  <section id="new-post">
+    <form id="postForm">
+      <input type="text" id="postTitle" placeholder="Post Title" required>
+      <span class="error" id="titleError"></span>
+      <textarea id="postContent" placeholder="Write something spontaneous..." rows="5" required></textarea>
+      <span class="error" id="contentError"></span>
+      <button type="submit">Create Post:</button>
+    </form>
+  </section>
+
+  <!-- Posts Section -->
+  <section id="posts-section">
+    <div id="postsList"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
